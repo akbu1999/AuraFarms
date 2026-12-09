@@ -1,0 +1,5 @@
+.git
+.local
+.env*
+dist
+node_modules
