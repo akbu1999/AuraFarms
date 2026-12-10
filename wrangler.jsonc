@@ -1,0 +1,12 @@
+{
+  "name": "aurafarms",
+  "main": "dist/server/index.js",
+  "compatibility_date": "2026-12-09",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "aura-farms",
+      "database_id": "4e1e895b-6c0f-4cd2-9a6c-bde80a8acf7f"
+    }
+  ]
+}
